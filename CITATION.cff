@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite it using the metadata below.
+title: 'MegaMem: A Retrieval Solution for Ultra-Large Context Windows'
+type: software
+authors:
+- given-names: Xinyuan
+  family-names: Song
+- given-names: Bowen
+  family-names: Zhu
+- given-names: Hasibul
+  family-names: Haque
+- given-names: Liang
+  family-names: Zhao
+repository-code: https://github.com/xfab-xinyuansong/MegaMem
